@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>Expense Tracker</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+    <h2>Current Month Summary</h2>
+
+    <div id="month-total" class="box">Loading...</div>
+
+    <button onclick="window.location='add.html'" class="primary-btn">Add Expense</button>
+    <button onclick="window.location='charts.html'" class="secondary-btn">View Graphs</button>
+    <button onclick="window.location='history.html'" class="secondary-btn">History</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

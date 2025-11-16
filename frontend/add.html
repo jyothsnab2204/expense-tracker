@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Expense</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>Add Expense</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+    <input id="amount" type="number" placeholder="Amount (₹)">
+    
+    <select id="category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Work</option>
+        <option>Home</option>
+        <option>Shopping</option>
+        <option>Groceries</option>
+        <option>Electrical</option>
+        <option>Others</option>
+    </select>
+
+    <input id="note" type="text" placeholder="Note">
+
+    <button onclick="addExpense()" class="primary-btn">Add</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

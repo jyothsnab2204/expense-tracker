@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f3f6ff;
+}
+
+.auth-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.auth-container {
+    background: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px #cfcfcf;
+}
+
+input, select {
+    width: 90%;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 95%;
+    padding: 10px;
+    background: #4a67ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.small-text {
+    font-size: 14px;
+}
+
+.navbar {
+    background: #4a67ff;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container {
+    padding: 20px;
+}
+
+.box {
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    margin: 10px 0;
+    box-shadow: 0 0 8px #ccc;
+}
+
+.primary-btn {
+    background: #4a67ff;
+}
+
+.secondary-btn {
+    background: #8a9cff;
+    margin-top: 10px;
+}
